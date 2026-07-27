@@ -382,7 +382,7 @@ export default function Home() {
           {/* الاسم */}
           <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 1.2 }}>
             <Typewriter
-              text="محمود عبدالعزيز"
+              text="محمد عبدالعزيز"
               className="text-3xl sm:text-5xl md:text-7xl font-bold text-transparent bg-clip-text bg-linear-to-r from-gold via-yellow-300 to-gold bg-size-[300%_auto] animate-glow"
             />
           </motion.div>
