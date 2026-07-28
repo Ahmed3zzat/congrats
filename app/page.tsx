@@ -195,9 +195,23 @@ const RankBadge = () => (
     >
       ⭐
     </motion.span>
+    <motion.span
+      animate={{ scale: [1, 1.3, 1] }}
+      transition={{ duration: 1.5, repeat: Infinity, ease: "easeInOut" }}
+      className="text-xl sm:text-2xl text-gold"
+    >
+      ⭐
+    </motion.span>
     <span className="text-xl sm:text-2xl md:text-3xl font-bold text-gold animate-glow">
       عقيد
     </span>
+    <motion.span
+      animate={{ scale: [1, 1.3, 1] }}
+      transition={{ duration: 1.5, repeat: Infinity, ease: "easeInOut", delay: 0.5 }}
+      className="text-xl sm:text-2xl text-gold"
+    >
+      ⭐
+    </motion.span>
     <motion.span
       animate={{ scale: [1, 1.3, 1] }}
       transition={{ duration: 1.5, repeat: Infinity, ease: "easeInOut", delay: 0.5 }}
