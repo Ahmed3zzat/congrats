@@ -173,7 +173,7 @@ const Typewriter = ({ text, className }: { text: string; className?: string }) =
   return <span className={className}>{displayed}</span>;
 };
 
-// ---------- 5. رتبة المقدم ----------
+// ---------- 5. رتبة العقيد  ----------
 const RankBadge = () => (
   <motion.div
     className="inline-flex items-center gap-3 sm:gap-4 px-4 sm:px-6 py-1.5 sm:py-2 bg-gold/10 border border-gold/30 rounded-full backdrop-blur-sm"
@@ -196,7 +196,7 @@ const RankBadge = () => (
       ⭐
     </motion.span>
     <span className="text-xl sm:text-2xl md:text-3xl font-bold text-gold animate-glow">
-      مقدم
+      عقيد
     </span>
     <motion.span
       animate={{ scale: [1, 1.3, 1] }}
@@ -352,7 +352,7 @@ export default function Home() {
             <div className="flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-4 mb-4 sm:mb-6">
               <span className="text-3xl sm:text-4xl">🇪🇬</span>
               <p className="text-gold/80 text-xs sm:text-sm md:text-base uppercase tracking-[0.2em] sm:tracking-[0.4em] font-semibold text-center">
-                جمهورية مصر العربية • وزارة الدفاع
+                جمهورية مصر العربية • وزارة الداخلية
               </p>
               <span className="text-3xl sm:text-4xl">🇪🇬</span>
             </div>
